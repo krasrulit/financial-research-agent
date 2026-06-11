@@ -1,0 +1,4 @@
+yfinance
+anthropic
+python-dotenv
+pandas
